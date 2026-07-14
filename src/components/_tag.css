@@ -1,0 +1,13 @@
+@layer components {
+    .tag {
+        @apply flex flex-col gap-2 px-4 py-1 items-center text-sm text-gray-200 rounded-2xl;
+
+        &.active {
+            @apply bg-primary-300;
+        }
+
+        &.inactive {
+            @apply bg-gray-700;
+        }
+    }
+}

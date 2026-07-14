@@ -1,0 +1,12 @@
+@layer components {
+  :root {
+      --height-header: 80px;
+  }
+  .vertical-area {
+    @apply flex flex-col gap-4;
+  }
+
+  .shadow-dark {
+    box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.4);
+  }
+}

@@ -1,0 +1,30 @@
+@layer components {
+    @media (min-width: 768px){
+        .main.active{
+            margin-left: 0px;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 767px){
+        .slider-respon {
+            @apply -translate-x-full;
+        }
+    }
+
+    .sidebar-menu {
+        @apply fixed left-0 top-[var(--height-header)] w-64 h-full 
+        pl-7 z-40 box-content
+        transition-transform
+        overflow-auto
+        ;
+
+        /* & > span {
+            @apply block my-1 text-gray-500 font-bold;
+        } */
+    }
+
+    .sidebar-overlay {
+        @apply fixed top-[var(--height-header)] left-0 w-full h-full bg-black/50 z-40 md:hidden
+    }
+}

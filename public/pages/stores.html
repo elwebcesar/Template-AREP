@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../styles/output.css" />
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.3.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header_logo">
+      <button type="button" class="sidebar-toggle">
+        <iconify-icon icon="charm:menu-hamburger"></iconify-icon>
+      </button>
+      <a href="#">
+        <img src="../assets/img/logo-asistente.svg" alt="Logo Asistente Revisión de Pagos AREP">
+      </a>
+      <h3 class="header_logo--title"><span>Asistente Revisión de Pagos</span> AREP</h3>
+    </div>
+    <div class="header_info">
+      <div class="header_info--profile">
+        <iconify-icon icon="mingcute:user-2-line"></iconify-icon>
+      </div>
+      <div class="header_info--name">
+        <h6>Admin</h6>
+        <span>Administrador</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <nav class="sidebar-menu transform">
+    <ul class="lateralmenu card-type2 shadow-dark">
+      <li class="group">
+        <a href="home.html">
+          <iconify-icon icon="mingcute:home-6-line"></iconify-icon> Inicio
+        </a>        
+      </li>
+      <li class="group">
+        <a href="records.html">
+          <iconify-icon icon="mingcute:report-forms-line"></iconify-icon> Registros
+        </a>        
+      </li>
+      <li class="group">
+        <a href="reports.html">
+          <iconify-icon icon="mingcute:chart-bar-2-line"></iconify-icon> Reportes
+        </a>        
+      </li>
+      <li class="group">
+        <a href="phones.html">
+          <iconify-icon icon="jam:phone"></iconify-icon> Teléfonos
+        </a>        
+      </li>
+      <li class="group">
+        <a href="stores.html" class="active">
+          <iconify-icon icon="mingcute:store-line"></iconify-icon> Puntos de Venta
+        </a>        
+      </li>
+      <li class="group">
+        <a href="managers.html">
+          <iconify-icon icon="mingcute:user-2-line"></iconify-icon> Responsables
+        </a>        
+      </li>
+      <!--
+      <li class="group">
+        <a href="#" class="sidebar-dropdown-toggle">
+          <iconify-icon icon="flowbite:users-solid"></iconify-icon> Usuarios
+        </a>
+        <ul>
+            <li><a href="#" class="active">Todos</a></li>
+            <li><a href="#">Uno</a></li>
+          </ul>
+      </li>
+      -->
+      <li class="group">
+        <a href="login.html">
+          <iconify-icon icon="mingcute:align-arrow-right-line"></iconify-icon> Cerrar Sesión
+        </a>        
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main -->
+  <main class="main">
+    <section class="main_data">
+      <header>
+        <h2><iconify-icon icon="mingcute:store-line"></iconify-icon> Puntos de Venta</h2>
+      </header>
+      <hr>
+      <article>
+        <div class="article-header justify-end">
+          <div class="over-element">
+            <input type="password" class="input" placeholder="Buscar"/>
+            <div class="over-element--el">
+              <iconify-icon icon="mingcute:search-line"></iconify-icon>
+            </div>
+          </div>
+        </div>
+        <div class="container-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>Ubicación</th>
+                <th class="w-px whitespace-nowrap">Estado</th>
+                <th class="w-px whitespace-nowrap">Editar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Centro comercial</td>
+                <td>C.C. La Luz, calle 20 12-02</td>
+                <td>
+                  <span class="tag active">
+                    Activo
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-secondary only-icon" aria-label="Editar punto de venta">
+                    <iconify-icon icon="mingcute:edit-2-fill"></iconify-icon>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Centro</td>
+                <td>Cra 5 04-11</td>
+                <td>
+                  <span class="tag active">
+                    Activo
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-secondary only-icon" aria-label="Editar punto de venta">
+                    <iconify-icon icon="mingcute:edit-2-fill"></iconify-icon>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Norte</td>
+                <td>Calle 64 14-21</td>
+                <td>
+                  <span class="tag active">
+                    Activo
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-secondary only-icon" aria-label="Editar punto de venta">
+                    <iconify-icon icon="mingcute:edit-2-fill"></iconify-icon>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sur</td>
+                <td>Calle 4s 04-21</td>
+                <td>
+                  <span class="tag inactive">
+                    Inactivo
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-secondary only-icon" aria-label="Editar punto de venta">
+                    <iconify-icon icon="mingcute:edit-2-fill"></iconify-icon>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <nav class="pagination" aria-label="Paginación de resultados">
+          <ul>
+            <li>
+              <button type="button" class="btn-secondary" aria-label="Ir a la página anterior" disabled>
+                <iconify-icon icon="mingcute:left-fill"></iconify-icon>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="btn-secondary active" aria-label="Ir a la página 1">1</button>
+            </li>
+            <li>
+              <button type="button" class="btn-secondary" aria-current="page" aria-label="Página actual, página 2">2</button>
+            </li>
+            <li>
+              <button type="button" class="btn-secondary" aria-label="Ir a la página 3">3</button>
+            </li>
+            <li>
+              <button type="button" class="btn-secondary" aria-label="Ir a la página siguiente">
+                <iconify-icon icon="mingcute:right-fill"></iconify-icon>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </article>
+    </section>
+  </main>
+  <script src="../js/components/DateInput.js"></script>
+  <script src="../js/components/SidebarToggle.js"></script>
+  <script src="../js/components/SidebarDropdown.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

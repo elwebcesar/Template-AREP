@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../styles/output.css" />
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.3.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <button type="button" class="sidebar-toggle">
+        <iconify-icon icon="charm:menu-hamburger"></iconify-icon>
+      </button>
+      <a href="#">
+        <img src="../assets/img/logo-asistente.svg" alt="Logo Asistente Revisión de Pagos">
+      </a>
+      <h4>Asistente Revisión de Pagos</h4>    
+    </div>
+  </header>
+
+
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a href="#" class="sidebar-brand">MiApp</a>
+      <nav class="sidebar-nav">
+        <a href="#" class="sidebar-link-active">Dashboard</a>
+        <a href="#" class="sidebar-link">Usuarios</a>
+        <a href="#" class="sidebar-link">Productos</a>
+        <a href="#" class="sidebar-link">Reportes</a>
+        <a href="#" class="sidebar-link">Configuración</a>
+      </nav>
+    </aside>
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div>
+        <h5 class="text-grey-800">Dashboard</h5>
+        <p class="text-xs text-grey-500">Resumen general</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="badge-grey">Admin</span>
+        <div class="w-8 h-8 rounded-full bg-primary-500 flex items-center justify-center text-white text-sm font-medium">CA</div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Stats -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <div class="card">
+          <p class="text-sm text-grey-500">Usuarios activos</p>
+          <p class="text-3xl font-bold text-black mt-1">1,284</p>
+          <span class="badge-success mt-2">+12%</span>
+        </div>
+        <div class="card">
+          <p class="text-sm text-grey-500">Ingresos</p>
+          <p class="text-3xl font-bold text-black mt-1">$45,600</p>
+          <span class="badge-success mt-2">+8%</span>
+        </div>
+        <div class="card">
+          <p class="text-sm text-grey-500">Pendientes</p>
+          <p class="text-3xl font-bold text-black mt-1">23</p>
+          <span class="badge-error mt-2">-3%</span>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Últimos registros</span>
+          <button class="btn-primary btn-sm">Exportar</button>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Rol</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-row">
+                <td class="font-medium">César Arias</td>
+                <td>cesar@ejemplo.com</td>
+                <td>Admin</td>
+                <td><span class="badge-success">Activo</span></td>
+              </tr>
+              <tr class="table-row">
+                <td class="font-medium">María López</td>
+                <td>maria@ejemplo.com</td>
+                <td>Editor</td>
+                <td><span class="badge-success">Activo</span></td>
+              </tr>
+              <tr class="table-row">
+                <td class="font-medium">Carlos Ruiz</td>
+                <td>carlos@ejemplo.com</td>
+                <td>Usuario</td>
+                <td><span class="badge-grey">Inactivo</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Modal example -->
+  <div class="modal-overlay" id="modal" style="display: none;">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">Confirmar</span>
+        <button class="modal-close" onclick="document.getElementById('modal').style.display='none'">&times;</button>
+      </div>
+      <div class="modal-body">
+        ¿Estás seguro de que deseas realizar esta acción?
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" onclick="document.getElementById('modal').style.display='none'">Cancelar</button>
+        <button class="btn-danger">Eliminar</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

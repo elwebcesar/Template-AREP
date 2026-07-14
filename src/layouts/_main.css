@@ -1,0 +1,25 @@
+@layer components {
+    .main {
+        @apply w-full pt-[var(--height-header)] md:w-[calc(100%-284px)] md:ml-[284px] min-h-screen transition-all;
+
+        &_data {
+            @apply flex flex-col gap-3.5 px-7 text-gray-100;
+
+            & header h2 {
+                @apply text-gray-100;
+
+                & iconify-icon {
+                    @apply text-gray-600;
+                }
+            }
+
+            & article {
+                @apply flex flex-col card-base bg-dark-300;
+            }
+
+            & .article-header {
+                @apply flex flex-col md:flex-row gap-3.5 p-3.5 bg-dark-400;
+            }
+        }
+    }
+}

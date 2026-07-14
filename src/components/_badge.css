@@ -1,0 +1,25 @@
+@layer components {
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary-50 text-primary-600;
+  }
+
+  .badge-success {
+    @apply badge bg-accuracy text-white;
+  }
+
+  .badge-error {
+    @apply badge bg-error text-white;
+  }
+
+  .badge-warning {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+
+  .badge-grey {
+    @apply badge bg-grey-100 text-grey-600;
+  }
+}

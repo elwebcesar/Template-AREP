@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="../styles/output.css" />
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.3.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+  <main class="min-h-screen flex items-center justify-center px-4">
+    <div class="w-full max-w-sm">
+      <div class="vertical-area card-type1 shadow-dark">
+        <div class="flex flex-col gap-2">
+          <div>
+            <img src="../assets/img/logo-asistente.svg" alt="Logo Asistente Revisión de Pagos AREP">
+          </div>
+          <h4>Asistente Revisión de Pagos AREP</h4>
+        </div>
+        <hr>
+        <form novalidate class="vertical-area" action="home.html" method="POST">
+          <div class="form-group">
+            <label for="email">Usuario</label>
+            <input type="email" id="email" placeholder="Digite su Usuario" />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Contraseña</label>
+            <div class="over-element" data-password-toggle>
+              <input type="password" id="password" class="input" placeholder="••••••••" data-password-input />
+              <div class="over-element--el">
+                <button type="button" data-password-btn>
+                  <iconify-icon data-password-icon icon="mdi:eye-outline"></iconify-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a href="#">Recuperar contraseña</a>
+
+          <div class="text-right">
+            <button type="submit" class="btn-primary">
+              Ingresar
+              <iconify-icon icon="mingcute:right-fill"></iconify-icon>
+            </button>
+          </div>
+        </form>
+      </div>
+  </main>
+
+  <script src="../js/components/PasswordToggle.js"></script>
+  <script src="../js/pages/login.js"></script>
+</body>
+</html>

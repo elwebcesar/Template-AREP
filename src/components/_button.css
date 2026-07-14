@@ -1,0 +1,51 @@
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl
+           transition-all duration-200 ease-in-out
+           /* focus:outline-none focus:ring-2 focus:ring-offset-2 */
+           disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn px-4 py-1.5 bg-primary-400  hover:bg-primary-300
+          disabled:opacity-50;
+    /* focus:ring-primary-300 */
+  }
+
+  .btn-secondary {
+    @apply btn px-5 py-2.5 text-gray-200 border border-grey-600 rounded-xl 
+        hover:!text-gray-200 hover:bg-primary-300 hover:border-primary-300
+        disabled:text-gray-500 disabled:bg-dark-400 disabled:border-gray-900;
+
+    & iconify-icon {
+      @apply text-2xl;
+    }
+
+    &.only-icon {
+      @apply px-3.5 text-gray-500;
+    }
+
+    &.active {
+      @apply cursor-default text-light bg-primary-500 border-primary-500;
+    }
+  }
+
+
+/* 
+
+  .btn-danger {
+    @apply btn bg-error text-white hover:opacity-90 focus:ring-error;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-grey-700 hover:bg-grey-100 focus:ring-grey-300;
+  }
+
+  .btn-sm {
+    @apply px-4 py-1.5 text-xs;
+  }
+
+  .btn-lg {
+    @apply px-8 py-3 text-base;
+  } */
+}

@@ -1,0 +1,9 @@
+@layer components {
+    .status {
+        @apply inline-grid px-3.5 py-2.5 text-gray-400 border border-grey-400 rounded-xl;
+
+        &.error {
+            @apply text-error border-error;
+        }
+    }
+}

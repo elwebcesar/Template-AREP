@@ -1,0 +1,62 @@
+@layer components {
+  .header {
+    /* --height-header: 60px; */
+    --logo-dimensions: 40px;
+    --sidebar-toggle-dimensions: 24px;
+    --profile-dimensions: 40px;
+
+    @apply fixed z-50 w-full flex flex-row p-7 items-center justify-between bg-dark-600;
+    height: var(--height-header);
+
+    button {
+        @apply m-0 p-0 flex items-center;
+    }
+
+    &_logo, &_info {
+      @apply flex flex-row items-center gap-2;
+    }
+
+    &_logo {
+      button.sidebar-toggle iconify-icon {
+        @apply text-grey-600;
+        font-size: var(--sidebar-toggle-dimensions);
+      }
+
+      a img {
+        width: var(--logo-dimensions);
+        height: var(--logo-dimensions);
+      }
+
+      &--title {
+        @apply text-sm xs:text-lg md:text-2xl;
+
+        & span {
+            @apply hidden xs:block;
+        }
+      }
+    }
+
+    &_info {
+      @apply text-grey-600;
+
+      &--profile {
+        @apply grid items-center border-2 border-gray-600 rounded-full;
+        width: var(--profile-dimensions);
+        height: var(--profile-dimensions);
+        font-size: var(--sidebar-toggle-dimensions);
+      }
+
+      &--name {
+        @apply hidden md:grid gap-0;
+
+        & h6 {
+            @apply text-light;
+        }
+
+        & span {
+            @apply text-sm;
+        }
+      }
+    }
+  }
+}

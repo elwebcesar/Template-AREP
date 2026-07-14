@@ -1,0 +1,17 @@
+@layer components {
+  .card-base {
+    @apply overflow-hidden rounded-xl;
+  }
+
+  .card-type1 {
+    @apply card-base p-7 bg-dark-300;
+  }
+
+  .card-type2 {
+    @apply card-base p-3.5 bg-dark-300;
+  }
+
+  .card-type3 {
+    @apply card-base p-3.5 bg-primary-600;
+  }
+}

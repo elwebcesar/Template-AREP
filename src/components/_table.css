@@ -1,0 +1,17 @@
+@layer components {
+  .container-table {
+    @apply px-3.5 py-2 overflow-x-auto;
+
+    & table {
+      @apply w-full text-left;
+
+      & th, td {
+        @apply px-2 py-3.5;
+      }
+
+      & td {
+        @apply text-gray-300 border-t border-grey-800;
+      }
+    }
+  }
+}
